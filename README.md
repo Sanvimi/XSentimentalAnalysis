@@ -100,5 +100,5 @@ Pie Chart:
 ---
 
 ## 👨‍💻 Author  
-**Deepak Saini**  
-📍 B.Tech CSE | Data & AI Enthusiast  
+**Sanvi Mittal**  
+📍 B.Tech IT | Data & AI Enthusiast  
